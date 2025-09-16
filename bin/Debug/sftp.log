@@ -1,0 +1,30 @@
+2025-09-16 20:13:44,566 [17] INFO  SftpLibrary.SftpHelper - Verifying SFTP connection...
+2025-09-16 20:14:18,038 [NonParallelWorker] INFO  SftpLibrary.SftpHelper - Uploading file using domain name...
+2025-09-16 20:14:18,046 [NonParallelWorker] INFO  SftpLibrary.SftpHelper - Starting UploadSFTPFile...
+2025-09-16 20:14:39,162 [NonParallelWorker] ERROR SftpLibrary.SftpHelper - Error in UploadSFTPFile
+System.Net.Sockets.SocketException (0x80004005): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+   at Renci.SshNet.Abstractions.SocketAbstraction.ConnectCore(Socket socket, IPEndPoint remoteEndpoint, TimeSpan connectTimeout, Boolean ownsSocket)
+   at Renci.SshNet.Connection.ConnectorBase.SocketConnect(String host, Int32 port, TimeSpan timeout)
+   at Renci.SshNet.Session.Connect()
+   at Renci.SshNet.BaseClient.CreateAndConnectSession()
+   at Renci.SshNet.BaseClient.Connect()
+   at SftpLibrary.SftpHelper.UploadSFTPFile(String hostname, String username, String password, Int32 port, String sourcefile, String destinationpath) in C:\Users\umesh\source\repos\Library\SftpLibrary\SftpLibrary\SftpHelper.cs:line 24
+2025-09-16 20:14:39,316 [NonParallelWorker] INFO  SftpLibrary.SftpHelper - Uploading file using IP address...
+2025-09-16 20:14:39,316 [NonParallelWorker] INFO  SftpLibrary.SftpHelper - Starting UploadSFTPFile...
+2025-09-16 20:15:00,367 [NonParallelWorker] ERROR SftpLibrary.SftpHelper - Error in UploadSFTPFile
+System.Net.Sockets.SocketException (0x80004005): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+   at Renci.SshNet.Abstractions.SocketAbstraction.ConnectCore(Socket socket, IPEndPoint remoteEndpoint, TimeSpan connectTimeout, Boolean ownsSocket)
+   at Renci.SshNet.Connection.ConnectorBase.SocketConnect(String host, Int32 port, TimeSpan timeout)
+   at Renci.SshNet.Session.Connect()
+   at Renci.SshNet.BaseClient.CreateAndConnectSession()
+   at Renci.SshNet.BaseClient.Connect()
+   at SftpLibrary.SftpHelper.UploadSFTPFile(String hostname, String username, String password, Int32 port, String sourcefile, String destinationpath) in C:\Users\umesh\source\repos\Library\SftpLibrary\SftpLibrary\SftpHelper.cs:line 24
+2025-09-16 20:15:00,371 [NonParallelWorker] INFO  SftpLibrary.SftpHelper - Verifying SFTP connection...
+2025-09-16 20:15:21,422 [NonParallelWorker] ERROR SftpLibrary.SftpHelper - Connection failed
+System.Net.Sockets.SocketException (0x80004005): A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+   at Renci.SshNet.Abstractions.SocketAbstraction.ConnectCore(Socket socket, IPEndPoint remoteEndpoint, TimeSpan connectTimeout, Boolean ownsSocket)
+   at Renci.SshNet.Connection.ConnectorBase.SocketConnect(String host, Int32 port, TimeSpan timeout)
+   at Renci.SshNet.Session.Connect()
+   at Renci.SshNet.BaseClient.CreateAndConnectSession()
+   at Renci.SshNet.BaseClient.Connect()
+   at SftpLibrary.SftpHelper.VerifySftpConnection(String hostname, Int32 port, String username, String password) in C:\Users\umesh\source\repos\Library\SftpLibrary\SftpLibrary\SftpHelper.cs:line 52
